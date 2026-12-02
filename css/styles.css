@@ -311,6 +311,9 @@ html:not(.js) .figura,.pronta .figura{opacity:1;transform:translateX(-50%) trans
 .rodape-links{display:flex;flex-wrap:wrap;gap:0 22px}
 .rodape-links a{padding:8px 0;font-weight:500;color:var(--creme)}
 .rodape :focus-visible{outline-color:var(--creme)}
+.rodape-credito{grid-column:1/-1;justify-self:start;margin-top:6px;padding:8px 14px;border:1px solid rgba(234,219,208,.28);border-radius:999px;font-size:.78rem;color:#EADBD0}
+.rodape-credito a{font-weight:600;color:var(--creme);text-decoration:underline;text-underline-offset:3px}
+.rodape-credito a:hover{text-decoration-thickness:2px}
 .wa-flutuante{position:fixed;right:16px;bottom:max(16px,env(safe-area-inset-bottom));z-index:20;display:flex;align-items:center;gap:9px;min-height:52px;padding:0 20px;border:1px solid var(--rosa);border-radius:999px;background:var(--bordo);color:var(--creme);font-weight:600;font-size:.92rem;text-decoration:none;box-shadow:0 12px 26px -10px rgba(58,20,22,.8);opacity:0;pointer-events:none;transform:translateY(16px);transition:opacity .4s,transform .4s var(--saida)}
 .wa-flutuante.ver{opacity:1;pointer-events:auto;transform:none}
 .wa-flutuante svg{width:24px;height:24px}
